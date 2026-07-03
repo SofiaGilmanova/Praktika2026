@@ -1,0 +1,32 @@
+body {
+    font-family: Verdana, sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: #F5F0E9;
+}
+
+nav {
+    background: #930500;
+    padding: 15px;
+    text-align: center;
+}
+
+    nav a {
+        color: #F5F0E9;
+        margin: 0 20px;
+        text-decoration: none;
+        font-size: 18px;
+    }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+.container {
+    max-width: 1600px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
